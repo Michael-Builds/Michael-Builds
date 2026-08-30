@@ -128,10 +128,10 @@ I work across Angular admin portals, NestJS APIs, React Native mobile apps, Post
   <a href="https://github.com/Michael-Builds">
     <img src="https://img.shields.io/github/followers/Michael-Builds?style=for-the-badge&logo=github&label=Followers&color=161B22" alt="GitHub Followers" />
   </a>
-  <a href="https://github.com/Michael-Builds?tab=repositories">
-    <img src="https://badgen.net/github/repos/Michael-Builds?label=public%20repos&icon=github&color=161B22" alt="Public Repos" />
-  </a>
   <img src="https://img.shields.io/github/stars/Michael-Builds?style=for-the-badge&logo=github&label=Stars&color=161B22" alt="GitHub Stars" />
+  <a href="https://github.com/Michael-Builds?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-View%20All-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+  </a>
 </p>
 
 <p align="center">
