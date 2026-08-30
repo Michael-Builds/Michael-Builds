@@ -2,7 +2,7 @@
 
   <!-- Replace with your banner: upload image to this repo and use raw.githubusercontent.com URL -->
   <!-- Google Drive /view/ links do NOT work in img tags -->
-  <img alt="Banner" width="100%" src="https://raw.githubusercontent.com/Michael-Builds/Michael-Builds/main/assets/banner.png">
+  <img alt="Banner" width="100%" src="https://raw.githubusercontent.com/Michael-Builds/Michael-Builds/banner.jpg">
 
   <h1>Michael Kabanda</h1>
   <h3>Full-Stack Software Engineer · Fintech · Enterprise Systems</h3>
