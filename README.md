@@ -6,6 +6,8 @@
   <h3>Full-Stack Software Engineer · Fintech · Enterprise Systems</h3>
   <p>Accra, Ghana · TypeScript · Angular · NestJS · React Native</p>
 
+  ![Profile Views](https://komarev.com/ghpvc/?username=Michael-Builds&label=Profile%20views&color=0e75b6&style=flat)
+
 </div>
 
 ---
@@ -14,113 +16,81 @@
 
 Full-stack software engineer building production web and mobile applications for fintech, property operations, identity verification, payments, lending, and enterprise admin workflows.
 
-I work across Angular admin portals, NestJS APIs, React Native mobile apps, PostgreSQL and MongoDB data layers, and AWS-hosted systems with JWT/RBAC security, Paystack and Stripe integrations, and UAT-ready release processes.
-
 **B.Tech Computer Science (First Class Honours)** — Ho Technical University
 
 ---
 
-## Projects
+## Achievements
 
-### PropFlow
+### 🏢 PropFlow — Property Operations Platform
+- 🏗️ Architected full-stack property management system: leasing, invoicing, arrears, maintenance SLAs, compliance vault, and RBAC dashboards
+- 🔐 Built NestJS API with 20+ modules, Prisma/PostgreSQL, Redis queues, JWT auth, S3 storage, and real-time messaging
+- 📊 Delivered Angular 21 operator UI with dashboards, searchable tables, detail workflows, and CSV/PDF exports
 
-Property operations platform for landlords and property managers. Covers portfolio and unit management, leasing (create, renew, terminate), rent invoicing, payment posting, arrears aging, maintenance tickets with SLA tracking, compliance document vault, in-app notifications, audit logs, and role-based dashboards for owners, managers, finance, vendors, and tenants.
+### 🛡️ TrustNET Admin — Identity & Verification Platform
+- 🧩 Built Angular 21 operational dashboard for multi-tenant KYC/KYB, API keys, webhooks, audit logs, and gateway monitoring
+- 🎨 Created reusable component library (data tables, charts, modals, form dialogs) used across 15+ admin modules
+- 🔑 Implemented RBAC-gated navigation and verification workflows for regulated fintech clients
 
-**Stack:** Angular 21, NestJS, PostgreSQL, Prisma, Redis, BullMQ, JWT/RBAC, S3, Socket.IO, CSV/PDF exports.
+### 🛂 Ghana eVisa — Digital Visa Services
+- 📱 Developed public-facing visa application flows: onboarding, document submission, tracking, and status updates
+- 🌐 Built responsive interfaces for high-volume government digital service use
+- ✅ Supported UAT and release readiness with backend and compliance teams
 
----
+### 🌉 Legacy Bridge — Fintech Integration Platform
+- 🔗 Built frontend for TrustNET-connected fintech integration platform for regulated client operations
+- 🧾 Delivered secure onboarding, verification journeys, and operational admin dashboards
+- 🔔 Integrated webhook-driven workflows with API gateway infrastructure
 
-### TrustNET Admin
+### 🏥 Insurance Platforms — beInsured / Broker Portals
+- 📋 Developed broker portals for policy workflows, verification, payments, and partner admin dashboards
+- 🔒 Integrated identity verification APIs for KYC/KYB compliance flows
+- 📈 Supported operational reporting interfaces for regulated insurance partners
 
-Operational control center for a multi-tenant identity verification and API gateway platform. Manages tenant onboarding, application registry, KYC/KYB verification sessions, provider adapters, API key lifecycle, webhook monitoring, alerts, audit logs, usage analytics, and gateway visibility (auth, validation, rate limiting).
+### 🚀 The Space App — Multi-Role Marketplace
+- 📦 Contributed across React Native mobile, Express API, and Angular admin for sellers, buyers, and influencers
+- 🛒 Implemented checkout, ShipTime shipping integration, and order/delivery UI flows
+- 💳 Built influencer onboarding, social-platform normalization, and Stripe/ShipTime reconciliation tooling
 
-**Stack:** Angular 21, Tailwind CSS, ApexCharts, reusable data-table and form-dialog component system, jsPDF exports.
+### 💰 Payments Hub — Centralized Paystack Service
+- 🏦 Designed centralized Paystack verification microservice for multiple client products
+- 🔁 Implemented idempotent webhook processing, HMAC-signed outbound notifications, and PostgreSQL persistence
+- 📖 Authored integration docs so client backends avoid duplicate Paystack implementation
 
----
+### 💎 PledgePoint Credit — Collateral Lending Platform
+- 📲 Built React Native (Expo) mobile app for collateral-based short-term lending in Ghana
+- ⚙️ Developed NestJS API for loan lifecycle, admin funding checkout, and disbursement settlement
+- 💸 Integrated Paystack, MTN MoMo, and Payments Hub for verified payment flows
 
-### Ghana eVisa Platform
+### 🧹 Tidyzon — On-Demand Cleaning (US)
+- 📱 Delivered React Native app for service booking, live order tracking, and in-app payments
+- 🔌 Integrated REST APIs and WebSockets for real-time customer–provider communication
+- 🧪 Supported UAT and production bug triage for performance-critical mobile features
 
-Public-facing and admin interfaces for digital visa application services. User onboarding, document submission, application tracking, status updates, and operational processing workflows designed for high-volume government digital service use.
+### 🎰 EnzerHub — Real-Time Lottery Platform
+- ⚡ Built dashboard with WebSocket live draw updates for 10,000+ active users
+- 💳 Integrated Stripe and Paystack processing 5,000+ monthly transactions at 99.9% success rate
+- 🚀 Optimized React frontend for 20% faster load times via code splitting and lazy loading
 
-**Stack:** Angular, TypeScript, REST API integration, responsive and accessible UI patterns.
+### 🏦 Loan Management Platform — Fintech
+- 📉 Architected NestJS loan system with Redis caching, cron repayment tracking, and JWT/RBAC
+- ⏱️ Improved API response times by 30%+ through caching and PostgreSQL query optimization
+- 🔔 Automated interest accrual, overdue notifications, and repayment scheduling
 
----
+### 📡 Network Monitoring Platform
+- 📶 Built ISP monitoring tracking bandwidth, 99.5%+ SLA uptime, and automated failover detection
+- ☁️ Maintained AWS deployments at 99.9% uptime for 10,000+ daily active users
+- 🛠️ Reduced average API response times by 25% through MongoDB query optimization
 
-### Legacy Bridge
+### 📦 api-paginate — Open Source (npm)
+- 🌍 Published TypeScript npm package for standardized API pagination (50+ weekly downloads)
+- 🧩 Zero dependencies — integrates with Express.js and NestJS
 
-Fintech integration platform connected to TrustNET for regulated client operations. Secure onboarding flows, verification journeys, operational admin dashboards, and webhook-driven backend integration for financial services clients.
-
-**Stack:** Angular, TypeScript, REST APIs, role-based admin experiences.
-
----
-
-### Insurance Platforms (beInsured / broker portals)
-
-Broker and partner-facing interfaces for regulated insurance operations — policy workflows, verification journeys, payment modules, notifications, and admin dashboards integrated with identity verification APIs.
-
-**Stack:** Angular, TypeScript, REST integration, TrustNET-connected verification flows.
-
----
-
-### The Space App
-
-Full-stack multi-role marketplace connecting sellers, buyers, and influencers. Hardware and software products, brand campaigns, ads, collaborations, checkout, Stripe and in-app payments, ShipTime shipping, real-time messaging, e-commerce store imports, and an Angular admin PWA.
-
-**Stack:** React Native (Expo), Express, Prisma, MongoDB, Redis, Bull queues, Socket.IO, Angular admin portal, AWS S3/SES, Stripe.
-
----
-
-### Payments Hub
-
-Centralized Paystack verification microservice for multiple client applications. Receives Paystack webhooks and callbacks, verifies transactions idempotently, persists state in PostgreSQL, and notifies client backends via signed `payment.verified` webhooks — so each product does not re-implement Paystack verification.
-
-**Stack:** NestJS, Prisma, PostgreSQL, Swagger, HMAC-signed outbound webhooks, test/live key switching.
-
----
-
-### PledgePoint Credit
-
-Collateral-based short-term lending platform for Ghana. Users pledge personal items as security for loans. Mobile app for borrowers, NestJS API for loan lifecycle, admin funding checkout, disbursement settlement, notifications, and Paystack/MTN MoMo payment flows. Integrates with Payments Hub for centralized payment verification.
-
-**Stack:** React Native (Expo), NestJS, PostgreSQL, Prisma, Redis, AWS S3, AWS SES, Paystack.
-
----
-
-### Tidyzon
-
-US-based on-demand cleaning service mobile application. Service booking, real-time order tracking, in-app payments, customer and provider profiles, and live status updates between customers and service providers.
-
-**Stack:** React Native, REST APIs, WebSockets, payment integration.
-
----
-
-### EnzerHub
-
-Real-time lottery and ticketing platform. User dashboards with live draw updates, Stripe and Paystack payment gateways processing thousands of monthly transactions, and performance-optimized React frontend for high concurrent usage.
-
-**Stack:** React, WebSockets, Stripe, Paystack.
-
----
-
-### Loan Management Platform (Fintech)
-
-Enterprise loan management system with modular NestJS backend, Redis caching, cron-based repayment and interest tracking, overdue notifications, JWT/RBAC, and PostgreSQL data model.
-
-**Stack:** NestJS, Redis, PostgreSQL, Prisma, scheduled jobs.
-
----
-
-### Network Monitoring Platform
-
-ISP service delivery monitoring infrastructure tracking bandwidth usage, 99.5%+ SLA uptime, and automated failover detection between primary and backup network links — reliability-critical operational alerting.
-
-**Stack:** NestJS, MongoDB, WebSockets, AWS, cron-based monitoring.
-
----
-
-### api-paginate
-
-Open-source npm package that standardizes pagination metadata and navigation links for Node.js APIs. TypeScript, zero dependencies, integrates with Express and NestJS.
+### 🎓 Education & Impact
+- 🏆 B.Tech Computer Science — **First Class Honours**
+- 🏆 HND Computer Science — **First Class Honours**
+- 👥 Mentored junior developers through code reviews and TypeScript best practices
+- 📄 Published technical documentation reducing onboarding time by up to 40%
 
 ---
 
@@ -137,7 +107,6 @@ Open-source npm package that standardizes pagination metadata and navigation lin
 ![React Native](https://img.shields.io/badge/react%20native-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=white)
 ![Next.js](https://img.shields.io/badge/next.js-%23000000.svg?style=for-the-badge&logo=next.js&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![NgRx](https://img.shields.io/badge/NgRx-%23A100FF.svg?style=for-the-badge&logo=ngrx&logoColor=white)
 
 ### Backend
 ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
@@ -145,41 +114,31 @@ Open-source npm package that standardizes pagination metadata and navigation lin
 ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
-### Databases and Caching
+### Databases
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-### Payments
+### Payments & Cloud
 ![Stripe](https://img.shields.io/badge/Stripe-008CDD?style=for-the-badge&logo=stripe&logoColor=white)
 ![Paystack](https://img.shields.io/badge/Paystack-00A859?style=for-the-badge&logo=paystack&logoColor=white)
-
-### Cloud
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
 ---
 
-## Expertise
+## GitHub Activity
 
-**Backend and APIs**
-- RESTful APIs and modular / microservices-style architecture with NestJS and Express
-- PostgreSQL and MongoDB schema design, query optimization, Prisma and Mongoose
-- JWT, RBAC, OAuth-pattern auth, OWASP-aware secure coding
-- Webhooks, idempotent payment processing, cron jobs, and background queues
+<div align="center">
 
-**Payments and Fintech**
-- Stripe and Paystack checkout, verification, and webhook handling
-- Centralized payment hub patterns for multi-product platforms
-- Lending workflows, loan ledgers, funding settlement, and disbursement tracking
-- PCI-aware and GDPR-aware operational practices
+![GitHub Streak](https://github-readme-streak-stats.demolab.com/?user=Michael-Builds&theme=dark&hide_border=true&background=0D1117&ring=238636&fire=238636&currStreakLabel=58A6FF)
 
-**Frontend and Mobile**
-- Angular enterprise admin dashboards, reusable component libraries, data tables, CSV/PDF exports
-- React and React Native apps with API integration, WebSockets, and real-time updates
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Michael-Builds&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=false&cache_seconds=86400)
 
-**Cloud and Infrastructure**
-- AWS: S3, EC2, SES, SNS — deployment pipelines, monitoring, and production uptime
-- CI/CD workflows, environment management, and UAT support
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Michael-Builds&layout=compact&theme=dark&hide_border=true&langs_count=8&cache_seconds=86400)
+
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Michael-Builds&theme=react-dark&hide_border=true&bg_color=0d1117&color=58a6ff&line=238636&point=f0883e)
+
+</div>
 
 ---
 
@@ -198,18 +157,6 @@ Open-source npm package that standardizes pagination metadata and navigation lin
 </p>
 
 **Email:** michaelkpantiramp@gmail.com
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Michael-Builds&show_icons=true&theme=dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Michael-Builds&layout=compact&theme=dark&hide_border=true)
-
-</div>
 
 ---
 
