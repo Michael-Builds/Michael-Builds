@@ -129,17 +129,16 @@ I work across Angular admin portals, NestJS APIs, React Native mobile apps, Post
     <img src="https://img.shields.io/github/followers/Michael-Builds?style=for-the-badge&logo=github&label=Followers&color=161B22" alt="GitHub Followers" />
   </a>
   <a href="https://github.com/Michael-Builds?tab=repositories">
-    <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/Michael-Builds&query=$.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&color=161B22" alt="Public Repos" />
+    <img src="https://badgen.net/github/repos/Michael-Builds?label=public%20repos&icon=github&color=161B22" alt="Public Repos" />
   </a>
   <img src="https://img.shields.io/github/stars/Michael-Builds?style=for-the-badge&logo=github&label=Stars&color=161B22" alt="GitHub Stars" />
-  <img src="https://img.shields.io/github/commits-last-month/Michael-Builds?style=for-the-badge&logo=github&label=Commits%20%2F%20Month&color=161B22" alt="Commits Last Month" />
 </p>
 
 <p align="center">
   <a href="https://github.com/Michael-Builds">
     <img src="https://img.shields.io/badge/View%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub Profile" />
   </a>
-  <a href="https://github.com/Michael-Builds?tab=overview&from=2025-01-01&to=2025-12-31">
+  <a href="https://github.com/Michael-Builds">
     <img src="https://img.shields.io/badge/Contribution%20Graph-181717?style=for-the-badge&logo=github&logoColor=white" alt="Contribution Graph" />
   </a>
 </p>
