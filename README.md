@@ -17,58 +17,58 @@ Full-stack software engineer building production web and mobile applications for
 
 I work across Angular admin portals, NestJS APIs, React Native mobile apps, PostgreSQL and MongoDB data layers, and AWS-hosted systems with JWT/RBAC security, Paystack and Stripe integrations, and UAT-ready release processes.
 
-**B.Tech Computer Science (First Class Honours)** — Ho Technical University
+**B.Tech Computer Science (First Class Honours)** - Ho Technical University
 
 ---
 
 ## Achievements
 
-### PropFlow — Property Operations Platform
+### PropFlow - Property Operations Platform
 - Architected full-stack property management system covering leasing, invoicing, arrears, maintenance SLAs, compliance vault, and role-based dashboards
 - Built NestJS API with modular domain design, Prisma/PostgreSQL, Redis job queues, JWT auth, S3 storage, and real-time messaging
 - Delivered Angular operator UI with dashboards, searchable data tables, detail workflows, and CSV/PDF exports
 
-### TrustNET Admin — Identity and Verification Platform
+### TrustNET Admin - Identity and Verification Platform
 - Built Angular operational dashboard for multi-tenant KYC/KYB, API keys, webhooks, audit logs, and gateway monitoring
 - Created reusable component library (data tables, charts, modals, form dialogs) used across 15+ admin modules
 - Implemented RBAC-gated navigation and verification workflows for regulated fintech clients
 
-### Ghana eVisa — Digital Visa Services
+### Ghana eVisa - Digital Visa Services
 - Developed public-facing visa application flows including onboarding, document submission, tracking, and status updates
 - Built responsive interfaces for high-volume government digital service use
 - Supported UAT and production release readiness with backend and compliance teams
 
-### Legacy Bridge — Fintech Integration Platform
+### Legacy Bridge - Fintech Integration Platform
 - Built frontend for TrustNET-connected fintech integration platform for regulated client operations
 - Delivered secure onboarding, verification journeys, and operational admin dashboards
 - Integrated webhook-driven workflows with API gateway infrastructure
 
-### Insurance Platforms — Broker Portals
+### Insurance Platforms - Broker Portals
 - Developed broker portals for policy workflows, verification, payments, and partner admin dashboards
 - Integrated identity verification APIs for KYC/KYB compliance flows
 - Supported operational reporting interfaces for regulated insurance partners
 
-### The Space App — Multi-Role Marketplace
+### The Space App - Multi-Role Marketplace
 - Contributed across React Native mobile, Express API, and Angular admin for sellers, buyers, and influencers
 - Implemented checkout, ShipTime shipping integration, and order/delivery UI flows
 - Built influencer onboarding, social-platform normalization, and payment reconciliation tooling
 
-### Payments Hub — Centralized Paystack Service
+### Payments Hub - Centralized Paystack Service
 - Designed centralized Paystack verification microservice for multiple client products
 - Implemented idempotent webhook processing, HMAC-signed outbound notifications, and PostgreSQL persistence
 - Authored integration documentation so client backends avoid duplicate Paystack implementation
 
-### PledgePoint Credit — Collateral Lending Platform
+### PledgePoint Credit - Collateral Lending Platform
 - Built React Native (Expo) mobile app for collateral-based short-term lending
 - Developed NestJS API for loan lifecycle, admin funding checkout, and disbursement settlement
 - Integrated Paystack, MTN MoMo, and Payments Hub for verified payment flows
 
-### Tidyzon — On-Demand Service Platform
+### Tidyzon - On-Demand Service Platform
 - Delivered React Native app for service booking, live order tracking, and in-app payments
 - Integrated REST APIs and WebSockets for real-time customer–provider communication
 - Supported UAT and production bug triage for performance-critical mobile features
 
-### EnzerHub — Real-Time Lottery Platform
+### EnzerHub - Real-Time Lottery Platform
 - Built dashboard with WebSocket live draw updates supporting 10,000+ active users
 - Integrated Stripe and Paystack processing 5,000+ monthly transactions at 99.9% success rate
 - Optimized React frontend for 20% faster load times through code splitting and lazy loading
@@ -83,13 +83,13 @@ I work across Angular admin portals, NestJS APIs, React Native mobile apps, Post
 - Maintained AWS deployments at 99.9% uptime for systems serving 10,000+ daily active users
 - Reduced average API response times by 25% through MongoDB query optimization
 
-### api-paginate — Open Source (npm)
+### api-paginate - Open Source (npm)
 - Published TypeScript npm package for standardized API pagination with 50+ weekly downloads
 - Zero dependencies; integrates with Express.js and NestJS
 
 ### Education and Leadership
-- B.Tech Computer Science — First Class Honours
-- HND Computer Science — First Class Honours
+- B.Tech Computer Science - First Class Honours
+- HND Computer Science - First Class Honours
 - Led code reviews, mentored junior developers, and established TypeScript best practices
 - Produced technical documentation reducing onboarding time by up to 40%
 
