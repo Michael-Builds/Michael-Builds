@@ -38,11 +38,6 @@ I work across Angular admin portals, NestJS APIs, React Native mobile apps, Post
 - Built responsive interfaces for high-volume government digital service use
 - Supported UAT and production release readiness with backend and compliance teams
 
-### Legacy Bridge - Fintech Integration Platform
-- Built frontend for TrustNET-connected fintech integration platform for regulated client operations
-- Delivered secure onboarding, verification journeys, and operational admin dashboards
-- Integrated webhook-driven workflows with API gateway infrastructure
-
 ### Insurance Platforms - Broker Portals
 - Developed broker portals for policy workflows, verification, payments, and partner admin dashboards
 - Integrated identity verification APIs for KYC/KYB compliance flows
