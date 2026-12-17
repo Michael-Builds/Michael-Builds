@@ -100,9 +100,9 @@ I work across Angular admin portals, NestJS APIs, React Native mobile apps, Post
 
 **Databases:** PostgreSQL, MongoDB, Redis
 
-**Payments:** Stripe, Paystack
+**Payments:** Stripe, Paystack, Fincra, Bachs
 
-**Cloud:** AWS (S3, EC2, SES, SNS)
+**Cloud:** AWS (S3, EC2, SES, SNS, CloudFont)
 
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
